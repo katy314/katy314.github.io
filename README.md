@@ -22,6 +22,7 @@ katy314.github.io/          ← Obsidian 筆記庫 ＝ Git repo
 │   └── _drafts/            ←   草稿                      🔒 不公開、不上 GitHub
 ├── templates/              ← Obsidian 模板
 ├── AGENTS.md / CLAUDE.md   ← AI 規則
+├── 首次安裝.bat            ← 第一次使用時安裝套件
 ├── 發布.bat                ← 存檔＋上傳文章
 ├── 驗收清單.md
 ├── .gitignore              ← 擋住 raw、wiki、草稿、日記、Obsidian 設定、金鑰
@@ -35,13 +36,9 @@ katy314.github.io/          ← Obsidian 筆記庫 ＝ Git repo
 
 ## 2. 第一次使用
 
-1. 打開 Obsidian →「開啟資料夾作為儲存庫」→ 選 `文件\katy314.github.io`
-2. 設定 → 核心外掛 → 開啟「範本」（模板資料夾已設定為 `templates`）
-3. 終端機在這個資料夾執行一次：
-   ```bash
-   npm ci
-   npx quartz plugin install
-   ```
+1. 點兩下 **`首次安裝.bat`**：自動安裝網站需要的套件（不會上傳任何東西）
+2. 打開 Obsidian →「開啟資料夾作為儲存庫」→ 選 `文件\katy314.github.io`
+3. 設定 → 核心外掛 → 開啟「範本」（模板資料夾已設定為 `templates`）
 
 ---
 
