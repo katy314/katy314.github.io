@@ -68,3 +68,7 @@ replit.nix
 .turbo/
 *.log
 publish-log.txt
+install.log
+
+# 搬家用的 Git bundle 檔
+*.bundle
