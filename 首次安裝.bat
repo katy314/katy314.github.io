@@ -21,11 +21,17 @@ if errorlevel 1 (
   exit /b 1
 )
 for /f "delims=" %%v in ('node -v') do echo OK: node %%v >> %LOG%
-git config core.fileMode false
-if not exist "quartz\" (
-  echo [1/3] 從 Git 還原網站檔案 ...
-  git restore . >> %LOG% 2>&1
+if not exist ".git\" (
+  if exist "repo.bundle" (
+    echo [1/3] 從 repo.bundle 建立 Git 紀錄與網站檔案 ...
+    git init -q -b main >> %LOG% 2>&1
+    git fetch -q repo.bundle main >> %LOG% 2>&1
+    git checkout -q -f -B main FETCH_HEAD >> %LOG% 2>&1
+  )
 )
+git config core.fileMode false
+git config user.name >nul 2>nul || git config user.name "katy314"
+git config user.email >nul 2>nul || git config user.email "katy314@users.noreply.github.com"
 if not exist "package.json" (
   echo FAIL: restore >> %LOG%
   echo [X] 還原失敗，請把這個視窗截圖給 Claude
