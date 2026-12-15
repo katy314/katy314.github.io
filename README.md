@@ -17,7 +17,9 @@ katy314.github.io/          ← Obsidian 筆記庫 ＝ Git repo
 │   ├── index.md            ←   概念索引＋標籤字典
 │   └── log.md              ←   更新日誌
 ├── content/                ← 我的文章                    🌐 公開到網站
-│   ├── index.md            ←   網站首頁
+│   ├── index.md            ←   網站首頁（依分類列出文章）
+│   ├── 基礎技術/           ←   分類：網路與資安基礎
+│   ├── AI協作建站/         ←   分類：和 AI 一起建置部落格
 │   ├── attachments/        ←   文章圖片
 │   └── _drafts/            ←   草稿                      🔒 不公開、不上 GitHub
 ├── templates/              ← Obsidian 模板
@@ -47,8 +49,8 @@ katy314.github.io/          ← Obsidian 筆記庫 ＝ Git repo
 1. 在 Obsidian 新增筆記，預設會建在 `content/_drafts/`
 2. 插入「文章模板」，寫完內容
 3. 照 [AGENTS.md 第 4 節](AGENTS.md) 的**發文前檢查清單**檢查
-4. 把檔案拖到 `content/`，檔名改成 `YYYY-MM-DD-標題`
-5. 在 `content/index.md` 加上這篇的連結
+4. 把檔案拖到對應的**分類資料夾**（例如 `content/基礎技術/`），檔名改成 `YYYY-MM-DD-標題`
+5. 在 `content/index.md` 對應的分類底下加上這篇的連結
 6. 本機預覽：
    ```bash
    npx quartz build --serve
@@ -95,5 +97,6 @@ git revert <編號>          # 用新的 commit 抵銷某次修改
 ## 6. 注意事項
 
 - **raw/ 和 wiki/ 不在 GitHub 上，沒有雲端備份。** 請另外備份（例如定期複製到隨身碟或雲端硬碟）。
+- 文章發布後不要再移動或改名，網址會改變；要新增分類請照 AGENTS.md 的分類規則。
 - 刪除或改名文章後，瀏覽器可能暫存舊選單幾分鐘，用無痕視窗（`Ctrl + Shift + N`）確認。
 - 舊網站 https://katy314.github.io/network-notes/ 仍保留，之後再決定是否刪除。
