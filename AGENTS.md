@@ -48,7 +48,19 @@
 
 ### content/ — 公開文章
 - 只放「我寫、準備公開」的文章。
-- `content/index.md` 是網站首頁，新增文章後要把連結加上去。
+- `content/index.md` 是網站首頁，新增文章後要把連結加到對應分類底下。
+
+### content/ 的主題分類
+文章一律放在分類資料夾裡，不放在 `content/` 根目錄。
+
+| 資料夾 | 網站顯示名稱 | 放什麼 |
+| --- | --- | --- |
+| `content/基礎技術/` | 基礎技術 | 網路與資安的基礎概念（VPN、VLAN、路由…） |
+| `content/AI協作建站/` | AI 協作建站 | 和 AI 一起建置這個部落格的過程與工具 |
+
+- 新增分類：建立資料夾 → 放一個 `index.md`（frontmatter 寫 `title: 顯示名稱` 和一句說明）→ 在首頁加上這個分類的區塊 → 更新本表。
+- 資料夾名稱不用空白；網站顯示名稱寫在該資料夾的 `index.md`。
+- **文章發布後不要再移動或改名**，網址會改變、別人手上的連結會失效。真的要搬，要在文章 frontmatter 加 `aliases` 讓舊網址轉到新網址，並先問我。
 
 ---
 
@@ -56,7 +68,7 @@
 
 | 種類 | 規則 | 範例 |
 | --- | --- | --- |
-| 文章 | `content/YYYY-MM-DD-標題.md` | `content/2026-12-15-OSPF筆記.md` |
+| 文章 | `content/分類/YYYY-MM-DD-標題.md` | `content/基礎技術/2026-12-15-OSPF筆記.md` |
 | 草稿 | 放 `content/_drafts/`，或檔名結尾 `.draft.md` | `content/_drafts/2026-12-16-VLAN實作.md` |
 | 圖片 | `content/attachments/文章簡稱-序號-說明.jpg`，英數與連字號 | `ospf-01-topology.jpg` |
 | 原始素材 | `raw/YYYY-MM-DD-主題.md` | `raw/2026-12-15-路由課筆記.md` |
@@ -91,9 +103,9 @@
 - [ ] 內容沒有第 3 節列出的任何東西
 - [ ] 沒有 `[[ ]]` 連到 `wiki/` 或 `raw/`；只連 `content/` 裡的文章
 - [ ] frontmatter 有 `title`、`date`、`tags`，沒有 `draft: true`
-- [ ] 檔名符合第 2 節
+- [ ] 檔名符合第 2 節，並放在正確的分類資料夾
 - [ ] 圖片都在 `content/attachments/`，打開看過沒有拍到別人或私人畫面
-- [ ] `content/index.md` 已加上這篇的連結
+- [ ] `content/index.md` 對應分類底下已加上這篇的連結
 - [ ] 本機預覽過：`npx quartz build --serve` → http://localhost:8080
 - [ ] `git status` 確認這次要上傳的檔案只有預期的那些
 
