@@ -92,11 +92,4 @@ git log --oneline          # 看歷史
 git revert <編號>          # 用新的 commit 抵銷某次修改
 ```
 
----
 
-## 6. 注意事項
-
-- **raw/ 和 wiki/ 不在 GitHub 上，沒有雲端備份。** 請另外備份（例如定期複製到隨身碟或雲端硬碟）。
-- 文章發布後不要再移動或改名，網址會改變；要新增分類請照 AGENTS.md 的分類規則。
-- 刪除或改名文章後，瀏覽器可能暫存舊選單幾分鐘，用無痕視窗（`Ctrl + Shift + N`）確認。
-- 舊網站 https://katy314.github.io/network-notes/ 仍保留，之後再決定是否刪除。
