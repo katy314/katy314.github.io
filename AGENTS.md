@@ -1,8 +1,8 @@
 # AGENTS.md — 網工班學習歷程 筆記庫規則
 
 > 給所有 AI 助手（Codex、Claude Code 等）。**每次動手前都先讀完這份檔案**，這份是唯一的規則來源。
-> 這個資料夾同時是 Obsidian 筆記庫、Git repo（katy314/katy314.github.io）和 Quartz 網站。
-> 網站：https://katy314.github.io
+> 這個資料夾同時是 Obsidian 筆記庫、Git repo（katy314/study-blog）和 Quartz 網站。
+> 網站：https://katy314.github.io/study-blog/
 
 ---
 
