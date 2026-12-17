@@ -5,7 +5,7 @@ configuration:
   enableSPA: true
   enablePopovers: true
   locale: zh-TW
-  baseUrl: katy314.github.io
+  baseUrl: katy314.github.io/study-blog
   ignorePatterns:
     - private
     - templates
